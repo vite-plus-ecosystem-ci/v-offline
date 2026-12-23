@@ -10,3 +10,13 @@ minimumReleaseAgeExclude:
   - '@voidzero-dev/*'
   - wrangler
   - miniflare
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  vite-plus: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+overrides:
+  vite@*: 'catalog:'
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: '*'
